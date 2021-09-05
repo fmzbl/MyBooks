@@ -94,7 +94,7 @@ def list_books(host):
         
 
 def main():
-    host = "http://localhost:5050"
+    host = "http://localhost:5000"
     commands = """Commands:
 
         exit: Exit program
