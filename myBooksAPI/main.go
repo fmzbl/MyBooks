@@ -11,7 +11,7 @@ var db *sql.DB
 var err error
 
 func connectDB() {
-	db, err = sql.Open("mysql", "root:root@tcp(127.0.0.1:3306)/myBooks")
+	db, err = sql.Open("mysql", "root:@tcp(127.0.0.1:3306)/myBooks")
 	if err != nil {
 		fmt.Println(err.Error())
 	} else {
