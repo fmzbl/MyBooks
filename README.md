@@ -1,6 +1,6 @@
 # MyBooks
 
-MyBooks is a simple books collection management system. It uses Go for the API that connects with a MariaDB database, and Python for the client application. 
+MyBooks is a simple books collection management system. It uses Go for the API that connects with a MariaDB database, the client application is made in Python.
 
 ## Try it out 
 
