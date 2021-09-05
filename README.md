@@ -6,7 +6,7 @@ MyBooks is a simple books collection management system. It uses Go for the API t
 
 1. Clon the repository.
 
-```bash
+```sh
 git clone https://github.com/FacuEspresso/MyBooks.git 
 ```
 2. Connect to your MariaDB Monitor. 
@@ -16,7 +16,7 @@ mariadb -u root -p
 Now, run the queries at the script.sql file to create the database and the table needed by the program.
 
 3. Go to the API directory, install dependencies and run de server. 
-```bash
+```sh
 cd myBooksAPI
 go get myBooksAPI
 go run myBooksAPI
@@ -26,6 +26,6 @@ go run myBooksAPI
 db, err = sql.Open("mysql", "root:@tcp(127.0.0.1:3306)/myBooks")
 ```
 4. Finally, in another terminal window, run the client.py file.
-```bash
+```sh
 python3 client.py
 ```
