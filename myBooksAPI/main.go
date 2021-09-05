@@ -22,7 +22,7 @@ func connectDB() {
 func main() {
 	defer db.Close()
 	connectDB()
-	server := NewServer("5050")
+	server := NewServer("5000")
 
 	server.Handle("/", "GET", HandleRoot)
 	server.Handle("/getbooks", "GET", GetBooks)
